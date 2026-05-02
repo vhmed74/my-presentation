@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;800&display=swap');
+      @keyframes slowZoom { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+      @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+      body { margin: 0; overflow: hidden; }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        box-sizing: border-box;
+        position: relative;
+        font-family: 'Inter', sans-serif;
+        display: flex;
+        flex-direction: column;
+        color: #1A365D;
+        overflow: hidden;
+      }
+      .background-layer { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: url('/home/ubuntu/electrolyte_presentation/bg_bright_final.jpg') no-repeat center center; background-size: cover; animation: slowZoom 40s ease-in-out infinite; z-index: -2; }
+      .overlay-layer { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(255,255,255,0.75); z-index: -1; }
+      
+      .header-area { padding-top: 60px; padding-left: 80px; animation: fadeInUp 0.8s ease-out; }
+      .slide-title { font-size: 56px; font-weight: 800; color: #2B6CB0; margin: 0; text-transform: uppercase; }
+      .accent-rule { height: 5px; background: linear-gradient(90deg, #2B6CB0, #63B3ED); width: 180px; margin-top: 10px; }
+
+      .members-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        padding: 40px 80px;
+        flex-grow: 1;
+        animation: fadeInUp 1s ease-out forwards;
+        opacity: 0;
+        animation-delay: 0.2s;
+      }
+      
+      .system-group { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); padding: 30px; border-top: 5px solid #2B6CB0; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+      .system-title { font-size: 24px; font-weight: 800; color: #2B6CB0; text-transform: uppercase; margin-bottom: 20px; border-bottom: 1px solid #E2E8F0; padding-bottom: 10px; }
+      
+      .member-list { list-style: none; padding: 0; margin: 0; }
+      .member-item { font-size: 20px; font-weight: 500; color: #2D3748; margin-bottom: 12px; display: flex; align-items: center; }
+      .member-num { font-weight: 800; color: #2B6CB0; margin-right: 15px; width: 30px; }
+      
+      .new-system-tag { font-size: 14px; font-weight: 800; background: #38A169; color: white; padding: 4px 10px; border-radius: 4px; margin-left: 10px; text-transform: uppercase; }
+
+      .footer-tag { padding: 15px 80px; font-size: 14px; font-weight: 800; color: #2B6CB0; text-transform: uppercase; background: rgba(255, 255, 255, 0.8); border-top: 1px solid #E2E8F0; }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="background-layer"></div>
+        <div class="overlay-layer"></div>
+        
+        <div class="header-area">
+            <h1 class="slide-title">Team Members</h1>
+            <div class="accent-rule"></div>
+        </div>
+
+        <div class="members-grid">
+            <div class="system-group">
+                <h2 class="system-title">Old System</h2>
+                <ul class="member-list">
+                    <li class="member-item"><span class="member-num">1</span> Omar Elsayed Elsakhawy</li>
+                    <li class="member-item"><span class="member-num">2</span> Mohamed Ahmed Sohail</li>
+                    <li class="member-item"><span class="member-num">3</span> Eman Abdelmejed Madin</li>
+                    <li class="member-item"><span class="member-num">4</span> Amir Mostafa Tawfik</li>
+                    <li class="member-item"><span class="member-num">5</span> Nada Ebrahim Sliman</li>
+                    <li class="member-item"><span class="member-num">6</span> Hagar Ahmed Shbl</li>
+                </ul>
+            </div>
+            <div class="system-group">
+                <h2 class="system-title">Old System (Cont.) &amp; New System</h2>
+                <ul class="member-list">
+                    <li class="member-item"><span class="member-num">7</span> Taha Ehab Elshazly</li>
+                    <li class="member-item"><span class="member-num">8</span> Elsayed Mohamed Elsayed</li>
+                    <li class="member-item"><span class="member-num">9</span> Nada Mohamed Taha</li>
+                    <li class="member-item"><span class="member-num">10</span> Mostafa Mahmoud Jabr</li>
+                    <li class="member-item"><span class="member-num">11</span> Ahmed Kamal Ali <span class="new-system-tag">New System</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-tag">Collaboration &amp; Excellence</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;800&display=swap');
+      @keyframes slowZoom { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+      @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+      body { margin: 0; overflow: hidden; }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        box-sizing: border-box;
+        position: relative;
+        font-family: 'Inter', sans-serif;
+        display: flex;
+        flex-direction: column;
+        color: #1A365D;
+        overflow: hidden;
+      }
+      .background-layer { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: url('/home/ubuntu/electrolyte_presentation/bg_bright_final.jpg') no-repeat center center; background-size: cover; animation: slowZoom 40s ease-in-out infinite; z-index: -2; }
+      .overlay-layer { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(255,255,255,0.75); z-index: -1; }
+      .header-area { padding-top: 60px; padding-left: 80px; padding-right: 80px; animation: fadeInUp 0.8s ease-out; }
+      .slide-title { font-size: 64px; font-weight: 800; color: #2B6CB0; margin-bottom: 10px; text-transform: uppercase; }
+      .accent-rule { height: 5px; background: linear-gradient(90deg, #2B6CB0, #63B3ED); width: 150px; margin-top: 10px; }
+      .content-grid { padding: 30px 80px; flex-grow: 1; }
+      .roadmap-table {
+        width: 100%; border-collapse: collapse; background: rgba(255, 255, 255, 0.85);
+        animation: fadeInUp 1s ease-out forwards; opacity: 0; animation-delay: 0.2s; border: 1px solid #E2E8F0;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.05); backdrop-filter: blur(10px);
+      }
+      .roadmap-table th { text-align: left; padding: 15px; background: rgba(247, 250, 252, 0.9); color: #2B6CB0; font-weight: 800; text-transform: uppercase; font-size: 14px; border-bottom: 2px solid #E2E8F0; }
+      .roadmap-table td { padding: 12px 15px; border-bottom: 1px solid #E2E8F0; font-size: 17px; font-weight: 500; color: #4A5568; }
+      .section-num { font-weight: 800; color: #2B6CB0; width: 40px; background: rgba(235, 248, 255, 0.9); }
+      .footer-tag { padding: 20px 80px; font-size: 14px; font-weight: 800; color: #2B6CB0; text-transform: uppercase; background: rgba(255, 255, 255, 0.8); border-top: 1px solid #E2E8F0; }
+    </style>
+</head>
+<body><div class="slide-container">
+        <div class="background-layer"></div>
+        <div class="overlay-layer"></div>
+        <div class="header-area">
+            <h1 class="slide-title">Presentation Roadmap</h1>
+            <div class="accent-rule"></div>
+        </div>
+        <div class="content-grid">
+            <table class="roadmap-table">
+                <thead>
+                    <tr>
+                        <th colspan="2">Clinical Foundations</th>
+                        <th colspan="2">Systems &amp; Operations</th>
+                        <th colspan="2">Advanced Topics</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="section-num">01</td><td>Introduction to Analysis</td>
+                        <td class="section-num">05</td><td>Sample Processing</td>
+                        <td class="section-num">09</td><td>Routine Maintenance</td>
+                    </tr>
+                    <tr>
+                        <td class="section-num">02</td><td>Significance of Key Ions</td>
+                        <td class="section-num">06</td><td>Operational Workflow</td>
+                        <td class="section-num">10</td><td>Troubleshooting</td>
+                    </tr>
+                    <tr>
+                        <td class="section-num">03</td><td>ISE Technology &amp; Physics</td>
+                        <td class="section-num">07</td><td>Calibration Science</td>
+                        <td class="section-num">11</td><td>Future Frontiers</td>
+                    </tr>
+                    <tr>
+                        <td class="section-num">04</td><td>Hardware Architecture</td>
+                        <td class="section-num">08</td><td>Quality Control (QC)</td>
+                        <td></td><td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+</div>
+</body>
+</html>

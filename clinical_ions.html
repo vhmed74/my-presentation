@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;800&display=swap');
+      @keyframes slowZoom { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+      @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+      body { margin: 0; overflow: hidden; }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        box-sizing: border-box;
+        position: relative;
+        font-family: 'Inter', sans-serif;
+        display: flex;
+        flex-direction: column;
+        color: #1A365D;
+        overflow: hidden;
+      }
+      .background-layer { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: url('/home/ubuntu/electrolyte_presentation/bg_bright_final.jpg') no-repeat center center; background-size: cover; animation: slowZoom 40s ease-in-out infinite; z-index: -2; }
+      .overlay-layer { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(255,255,255,0.75); z-index: -1; }
+      .header-area { padding-top: 60px; padding-left: 80px; padding-right: 80px; animation: fadeInUp 0.8s ease-out; }
+      .slide-title { font-size: 64px; font-weight: 800; color: #2B6CB0; margin-bottom: 10px; text-transform: uppercase; }
+      .accent-rule { height: 5px; background: linear-gradient(90deg, #2B6CB0, #63B3ED); width: 150px; margin-top: 10px; }
+      .content-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 20px; padding: 20px 80px; flex-grow: 1; }
+      .ions-table {
+        grid-column: span 12; border-collapse: collapse; width: 100%; background: rgba(255, 255, 255, 0.85);
+        animation: fadeInUp 1s ease-out forwards; opacity: 0; animation-delay: 0.2s; border: 1px solid #E2E8F0;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.05); backdrop-filter: blur(10px);
+      }
+      .ions-table th { text-align: left; padding: 15px; background: rgba(247, 250, 252, 0.9); color: #2B6CB0; font-weight: 800; text-transform: uppercase; font-size: 14px; border-bottom: 2px solid #E2E8F0; }
+      .ions-table td { padding: 15px; border-bottom: 1px solid #E2E8F0; font-size: 16px; font-weight: 500; color: #4A5568; }
+      .ion-symbol { font-weight: 800; color: #2B6CB0; width: 15%; }
+      .risk-box {
+        grid-column: span 12; background: rgba(43, 108, 176, 0.9); color: #FFFFFF; padding: 20px; margin-top: 10px;
+        animation: fadeInUp 1s ease-out forwards; opacity: 0; animation-delay: 0.4s; border-left: 8px solid #63B3ED;
+      }
+      .risk-title { font-size: 24px; font-weight: 800; color: #BEE3F8; margin-bottom: 8px; text-transform: uppercase; }
+      .risk-text { font-size: 16px; line-height: 1.5; margin: 0; }
+      .footer-tag { padding: 15px 80px; font-size: 14px; font-weight: 800; color: #2B6CB0; text-transform: uppercase; background: rgba(255, 255, 255, 0.8); border-top: 1px solid #E2E8F0; }
+    </style>
+</head>
+<body><div class="slide-container">
+        <div class="background-layer"></div>
+        <div class="overlay-layer"></div>
+        <div class="header-area">
+            <h1 class="slide-title">2. Clinical Significance</h1>
+            <div class="accent-rule"></div>
+        </div>
+        <div class="content-grid">
+            <table class="ions-table">
+                <thead>
+                    <tr>
+                        <th>Ion</th>
+                        <th>Reference Range</th>
+                        <th>Biological Role</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="ion-symbol">Sodium (Na+)</td>
+                        <td>135 – 145 mmol/L</td>
+                        <td>Primary extracellular cation; regulates osmotic pressure and water balance.</td>
+                    </tr>
+                    <tr>
+                        <td class="ion-symbol">Potassium (K+)</td>
+                        <td>3.5 – 5.0 mmol/L</td>
+                        <td>Major intracellular cation; critical for cardiac rhythm and muscle contraction.</td>
+                    </tr>
+                    <tr>
+                        <td class="ion-symbol">Chloride (Cl-)</td>
+                        <td>98 – 107 mmol/L</td>
+                        <td>Major extracellular anion; maintains electroneutrality and acid-base balance.</td>
+                    </tr>
+                    <tr>
+                        <td class="ion-symbol">Calcium (iCa2+)</td>
+                        <td>1.15 – 1.33 mmol/L</td>
+                        <td>Ionized form is physiologically active; essential for signaling.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="risk-box">
+                <h3 class="risk-title">Clinical Risk Factors</h3>
+                <p class="risk-text">Imbalances (Dysnatremia/Dyskalemia) can lead to severe complications, including cardiac arrhythmias and neurological deficits. Rapid detection is vital in acute care.</p>
+            </div>
+        </div>
+</div>
+</body>
+</html>
